@@ -46,6 +46,19 @@ form {
     text-align: center;
 }
 
+.form-container {
+    background-color: white;
+    width: 30%;
+    height: 70vh;
+    border: solid 1px #aaa;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+
 button {
     background-color: var(--yellow);
     font-weight: bold;
@@ -57,10 +70,6 @@ input,
 button {
     border-radius: 0.5rem;
     height: 2rem;
-}
-
-.mb {
-    margin-bottom: 2rem;
 }
 
 nav {
@@ -85,4 +94,60 @@ nav > a {
 
 nav > a:hover {
     background-color: var(--red);
+}
+
+.dropdown a {
+    color: var(--white);
+    text-decoration: none;
+}
+
+.dropdown-content a {
+    color: var(--white);
+}
+
+.dropdown-content a:hover {
+    background-color: var(--red);
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+    height: 100%;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.9);
+    min-width: 180px;
+    border-radius: 6px;
+    top: 100%;
+    left: 0;
+    z-index: 10;
+}
+
+.dropdown-content a {
+    color: var(--white);
+    padding: 10px 15px;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color: var(--red);
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown:hover > a {
+    background-color: var(--red);
+}
+
+.dropdown > a {
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    height: 100%;
+    padding: 0 1rem;
 }

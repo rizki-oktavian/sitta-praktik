@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Dashboard | Sistem Bahan Ajar</title>
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+
+    <body>
+        <nav>
+            <a href="stok.html">Informasi Bahan Ajar</a>
+            <a href="tracking.html">Tracking Pengiriman</a>
+
+            <div class="dropdown">
+                <a href="#">Laporan ▾</a>
+                <div class="dropdown-content">
+                    <a href="#">Laporan Penjualan</a>
+                    <a href="#">Laporan Stok</a>
+                    <a href="#">Laporan Pengiriman</a>
+                </div>
+            </div>
+
+            <a href="#">Histori Transaksi Bahan Ajar</a>
+        </nav>
+
+        <main style="flex-direction: column; gap: 1rem">
+            <p
+                id="greeting"
+                style="text-align: center; font-size: large; font-weight: bold"
+            >
+                SELAMAT <span id="time">PAGI</span>,
+                <span id="userName">USER</span>!
+            </p>
+            <h1>DASHBOARD APLIKASI SITTA</h1>
+            <h3>Sudahkah paket bahan ajar kamu sampai dengan tepat?</h3>
+            <h2>
+                <a href="tracking.html" style="text-decoration: underline"
+                    >CEK DI SINI!</a
+                >
+            </h2>
+        </main>
+
+        <script src="js/script.js"></script>
+    </body>
+</html>

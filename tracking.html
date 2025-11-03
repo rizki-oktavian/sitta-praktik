@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Dashboard | Sistem Bahan Ajar</title>
+        <link rel="stylesheet" href="css/style.css" />
+        <style>
+            form {
+                gap: 1rem;
+            }
+            .tracking-result {
+                min-height: 70%;
+            }
+        </style>
+    </head>
+
+    <body>
+        <nav>
+            <a href="stok.html">Informasi Bahan Ajar</a>
+            <a href="tracking.html">Tracking Pengiriman</a>
+
+            <div class="dropdown">
+                <a href="#">Laporan ▾</a>
+                <div class="dropdown-content">
+                    <a href="#">Laporan Penjualan</a>
+                    <a href="#">Laporan Stok</a>
+                    <a href="#">Laporan Pengiriman</a>
+                </div>
+            </div>
+
+            <a href="#">Histori Transaksi Bahan Ajar</a>
+        </nav>
+
+        <p id="greeting" style="text-align: center; position: relative">
+            Selamat <span id="time">Pagi</span>, <span id="userName">User</span>
+        </p>
+
+        <main id="tracking-content">
+            <div class="form-container">
+                <form>
+                    <label for="input">Masukkan Nomor Resi Bahan Ajar</label>
+                    <input type="text" name="no-resi" id="no-resi" />
+                    <button>Cari</button>
+                </form>
+                <div class="tracking-result"></div>
+            </div>
+        </main>
+
+        <script src="js/script.js"></script>
+    </body>
+</html>
