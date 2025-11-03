@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="css/style.css" />
+        <style>
+            #form-container {
+                background-color: white;
+                width: 30%;
+                height: 70vh;
+                border: solid 1px #aaa;
+                border-radius: 1rem;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                padding: 1rem;
+            }
+
+            #logo {
+                margin-top: 2rem;
+            }
+        </style>
+        <title>Login | Sistem Transaksi dan Tracking Bahan Ajar</title>
+    </head>
+    <body>
+        <main>
+            <div id="form-container">
+                <div id="logo">
+                    <img
+                        src="assets/logo-ut.png"
+                        alt="logo-ut"
+                        style="width: 150px"
+                    />
+                </div>
+                <form id="loginForm">
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="       Email"
+                        required
+                    />
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="       Password"
+                        required
+                    />
+                    <a href="#" id="forgotBtn">Lupa Password?</a>
+                    <button type="submit">Masuk</button>
+                    <a href="#" id="registerBtn">Belum punya akun?</a>
+                </form>
+            </div>
+        </main>
+
+        <script src="js/script.js"></script>
+        <script src="js/data.js"></script>
+    </body>
+</html>
